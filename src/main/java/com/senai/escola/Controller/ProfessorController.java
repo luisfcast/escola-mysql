@@ -2,6 +2,7 @@ package com.senai.escola.Controller;
 
 import com.senai.escola.Models.Aluno;
 import com.senai.escola.Service.AlunoService;
+import com.senai.escola.Service.ProfessorService;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -9,11 +10,12 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/alunos")
-public class AlunoController {
+public class ProfessorController {
     private final AlunoService alunoService;
 
-    public AlunoController(AlunoService alunoService) {
-        this.alunoService = alunoService;
+    public ProfessorController(ProfessorService professorService) {
+
+        this. = alunoService;
     }
 
     @GetMapping
